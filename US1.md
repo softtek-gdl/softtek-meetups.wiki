@@ -1,8 +1,8 @@
 ### US1 Registro de Usuario
 
-**Como** Usuario
-**Deseo que** acción
-**De tal manera** Valor de Negocio
+**Como** Visitante de la plataforma
+**Deseo que** pueda registrarme
+**De tal manera** que pueda tener una identidad en la plataforma.
 
 #### Criterios de Aceptación
 
