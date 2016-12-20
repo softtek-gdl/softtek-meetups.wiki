@@ -7,3 +7,4 @@
 * [US3 confirmación de cuenta](US3)
 * [US4 solicitud de cambio de contraseña](US4)
 * [US5 cambio de contraseña](US5)
+* [US6 Perfil](US6)
