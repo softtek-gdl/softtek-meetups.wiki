@@ -4,3 +4,4 @@
 
 * [US1 registro de usuario](US1)
 * [US2 validación de cuenta](US2)
+* [US3 confirmación de cuenta](US3)
