@@ -2,6 +2,7 @@
 
 ## User Registration Functionality
 
+##USUARIOS
 * [US1 Perfiles](US1)
 * [US2 registro de usuario](US2)
 * [US3 validación de cuenta](US3)
