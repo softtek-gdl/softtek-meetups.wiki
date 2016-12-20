@@ -1,8 +1,8 @@
-### Solicitud de Cambio de Contraseña
+### Confirmación de Cuenta
 
-**Como** usuario de la plataforma **deseo** poder solicitar un cambio de contraseña **de tal manera** que pueda ingresar una nueva contraseña asociada en la plataforma a mi usuario
+**Como** visitante de la plataforma **deseo** darle click al botón de validación de cuenta **de tal manera** que pueda confirmar mi correo electrónico en la plataforma
 
 Criterios de Aceptación
 
-* El usuario podrá dar click en el botón recuperar mi contraseña en la página de la plataforma
-* El usuario al dar click en el botón la plataforma me enviará un correo electrónico con una URL e instrucciones para reasignación de contraseña
+* El usuario cambiará de inactivo a activo en la base de datos
+* El usuario podrá ingresar a la plataforma con el username y password que proporcionó en el registro
