@@ -1,8 +1,10 @@
-### Confirmación de Cuenta
+### Validación de Cuenta
 
-**Como** visitante de la plataforma **deseo** darle click al botón de validación de cuenta **de tal manera** que pueda confirmar mi correo electrónico en la plataforma
+**Como** visitante de la plataforma **deseo** validar mi cuenta **de tal manera** que pueda validar mi correo electrónico en la plataforma
 
-Criterios de Aceptación
+Cirterios de Aceptación
 
-* El usuario cambiará de inactivo a activo en la base de datos
-* El usuario podrá ingresar a la plataforma con el username y password que proporcionó en el registro
+El proceso de validación debería:
+
+* Enviar un correo electrónico con una URL de validación de cuenta
+* El usuario no debería poder entrar a la plataforma aún
