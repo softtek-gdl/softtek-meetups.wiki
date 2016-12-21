@@ -7,4 +7,5 @@ Cirterios de Aceptación
 El proceso de validación debería:
 
 * Enviar un correo electrónico con una URL de validación de cuenta
-* El usuario no debería poder entrar a la plataforma aún
+* El usuario no debería poder entrar a la plataforma aún, si no confirma a través de un click en la URL que se envió a su correo electronico.
+* Un Usuario se define una vez completado este proceso.
