@@ -1,21 +1,14 @@
-### US1 Registro de Usuario
+### US1 Perfiles
 
-**Como** Visitante de la plataforma
-**Deseo que** pueda registrarme
-**De tal manera** que pueda tener una identidad en la plataforma.
+**Como** Usuario
+**Deseo que** podre tener los perfiles de administrator, user y staff
+**De tal manera** que pueda accesar a diferente información dentro de la plataforma
 
-#### Criterios de Aceptación
+Cirterios de Aceptación
 
-La creación de cuenta incluye
-
-* El nombre
-* Apellidos
-* Email
-* Usuario
-* Password
-
-Además
-
-* Email debería ser validado según standard (mínimo 8 caracteres, alfanúmerico, acepta .-)
-* Email debería ser único en la plataforma
-* Usuario debería ser mínimo de 6 carateres
+Solo podrá haber un administrador que otorgue a otros usuarios perfil de administrador
+El administrador solo puede dar perfil a usuarios de staff
+Para los demás usuarios, el perfil user, es por default
+El administrador tendrá control total de la pagina
+El staff solo puede accesar a XXXXXXXX información de la plataforma
+El usuario solo puede accesar a XXXXXXXX información de la plataforma
