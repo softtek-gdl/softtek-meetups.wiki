@@ -1,10 +1,14 @@
-### Validación de Cuenta
+### Registro de Usuario
 
-**Como** visitante de la plataforma **deseo** validar mi cuenta **de tal manera** que pueda validar mi correo electrónico en la plataforma
+**Como** Visitante de la plataforma **deseo** crear una cuenta **de tal manera** que pueda tener una identidad en la plataforma
 
 Criterios de Aceptación
 
-El proceso de validación debería:
+El proceso de validación deberá requerir:
 
-* Enviar un correo electrónico con una URL de validación de cuenta
-* El usuario no debería poder entrar a la plataforma aún
+* Correo electrónico (Único para cada usuario)
+* Nombre(s)
+* Apellidos
+* Nombre de Usuario
+* Contraseña
+* Confirmación de Contraseña
