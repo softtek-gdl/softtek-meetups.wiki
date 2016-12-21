@@ -6,7 +6,10 @@
 
 Criterios de Aceptación
 
-* El usuario dará clic en el enlace del sitio (Olvidé mi contraseña)
+* Caso 2. Usuario desconoce su contraseña y desea cambiarla.
+
+* El usuario dará clic en el enlace del sitio (Recuperar Contraseña)
 * El usuario ingresará su correo electrónico con el cual se registró en la plataforma “Softtek Meetup”
 * El sistema enviará un link de cambio de contraseña al correo electrónico
 * El usuario podrá entonces dar clic en el enlace generado por el sistema con lo cual se le re direccionará a una página para que ingrese su nueva contraseña
+* la contraseña se actualizara en la base de datos/table usuario.
