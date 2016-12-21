@@ -30,3 +30,5 @@
 * Descripción de la charla
 
 * Al crear un “Meetup” se asignará un estatus de creado.
+
+* Los temás y datos del meetup Debe ser aprobado por el Staff
