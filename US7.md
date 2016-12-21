@@ -7,7 +7,7 @@
 hay dos casos por cual se cambia una contraseña
 
 * Caso 1. Usuario conoce su contraseña, pero desea cambiarla. ->[US6]( US6)
-* Caso 2. Usuario desconoce su contraseña y desea cambiarla, para ambos casos se utilizará mismo flujo de trabajo. -> [US7]( US7)
+* Caso 2. Usuario desconoce su contraseña y desea cambiarla, para ambos casos se utilizará mismo flujo de trabajo. -> [US8]( US8)
 
 * El usuario podrá dar click a la URL del correo electrónico cambio de contraseña
 * El usuario será redirigido a una sección en la plataforma con dos campos para que ingrese su nueva contraseña
