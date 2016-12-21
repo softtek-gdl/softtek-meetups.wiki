@@ -2,7 +2,7 @@
 
 **Como** visitante de la plataforma **deseo** validar mi cuenta **de tal manera** que pueda validar mi correo electrónico en la plataforma
 
-Cirterios de Aceptación
+Criterios de Aceptación
 
 El proceso de validación debería:
 
