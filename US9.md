@@ -17,13 +17,6 @@ Criterios de Aceptación
 
 * Logo del “Meetup”
 
-* Organizadores (Serán usuarios pre-registrados)
-
-* Descripción (Se detallará brevemente la agenda del evento)
-
-* Nombre del ponente
-
-* Tiempo en el que durará su charla
+* Descripción (Se detallará brevemente la agenda del evento), contacto de organizador, incluye nombre de ponentes y tiempo de la charla.
 
 * Al crear un “Meetup” se asignará un estatus de creado.
-
