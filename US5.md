@@ -15,4 +15,5 @@ El perfil debe ser capaz de requerir Obligatoriamente al usuario
 * "Checklist" de tecnologías que les pudiera interesar
 * Fecha de Nacimiento
 * Genero
+* Trabajo Actual.
 
