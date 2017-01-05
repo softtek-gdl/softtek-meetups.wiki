@@ -18,6 +18,7 @@
 * [US9 Registro de Temas para “Meetup”  ](US9)
 * [US10 Visualización del “Meetup”  ](US10)
 * [US11 Solicitud de Registro de Usuario a “Meetup” ](US11)
+* [US11.1 Incluir QR code como ID para el check in de un Meetup ](US11.1)
 * [US12 Cierre de “Meetup” ](US12)
 * [US12.1 Feedback de Meetup ](US12.1)
 
