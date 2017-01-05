@@ -17,6 +17,7 @@
 ####MEET UP
 * [US9 Registro de Temas para “Meetup”  ](US9)
 * [US10 Visualización del “Meetup”  ](US10)
+* [US10.1 Mostrar un histórico de los últimos tres Meetups pasados ](US10.1)
 * [US11 Solicitud de Registro de Usuario a “Meetup” ](US11)
 * [US11.1 Incluir QR code como ID para el check in de un Meetup ](US11.1)
 * [US12 Cierre de “Meetup” ](US12)
