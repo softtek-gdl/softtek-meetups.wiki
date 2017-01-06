@@ -26,7 +26,7 @@
 * [US15 Posiciones Abiertas](US15)
 
 ####POSICIONES
-* [US16 Posiciones Abiertas  ](US16)
+* [US16 Listado de Posiciones](US16)
 * [US18 Listado de Posiciones  ](US17)
 * [US19 Borrado de Posiciones ](US18)
 
