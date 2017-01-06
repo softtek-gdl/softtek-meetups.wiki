@@ -10,18 +10,16 @@
 * [US5 Complementar la Información Perfil de Usuario ](US5)
 
 ####CONTRASEÑAS
-* [US6 solicitud de cambio de contraseña](US6)
-* [US7 cambio de contraseña](US7)
-* [US8 Recuperación de Contraseña](US8)
+* [US6 Solicitud de Cambio de Usuario y Contraseña](US6)
 
 ####MEET UP
-* [US9 Registro de Temas para “Meetup”  ](US9)
-* [US10 Visualización del “Meetup”  ](US10)
-* [US10.1 Mostrar un histórico de los últimos tres Meetups pasados ](US10.1)
-* [US11 Solicitud de Registro de Usuario a “Meetup” ](US11)
-* [US11.1 Incluir QR code como ID para el check in de un Meetup ](US11.1)
-* [US12 Cierre de “Meetup” ](US12)
-* [US12.1 Feedback de Meetup ](US12.1)
+* [US6 Registro de Temas para “Meetup”  ](US6)
+* [US7 Visualización del “Meetup”  ](US7)
+* [US8 Mostrar un histórico de los últimos tres Meetups pasados ](US8)
+* [US9 Solicitud de Registro de Usuario a “Meetup” ](US9)
+* [US10 Incluir QR code como ID para el check in de un Meetup ](US10)
+* [US11 Cierre de “Meetup” ](US11)
+* [US12 Feedback de Meetup ](US12)
 
 ####ASISTENCIA
 * [US13 Captura de Asistencia ](US13)
