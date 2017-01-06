@@ -19,7 +19,7 @@
 * [US10 Visualización del Meetup](US10)
 * [US11 Solicitud de Registro de Usuario a Meetup](US11)
 * [US12 Cierre de “Meetup” ](US12)
-* [US13 Feedback de Meetup ](US13)
+* [US13 Captura de Asistencia](US13)
 
 ####ASISTENCIA
 * [US14 Captura de Asistencia ](US14)
