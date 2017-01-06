@@ -28,5 +28,5 @@
 ####POSICIONES
 * [US16 Listado de Posiciones](US16)
 * [US17 Borrado de Posiciones](US17)
-* [US19 Borrado de Posiciones ](US18)
+* [US18 Free](US18)
 
