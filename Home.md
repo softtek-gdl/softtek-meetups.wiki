@@ -11,10 +11,10 @@
 
 ####CONTRASEÑAS
 * [US6 Solicitud de recuperación de Usuario y Contraseña](US6)
-
-####MEET UP
 * [US7 Cambio de Contraseña](US7)
 * [US8 Recuperación de Contraseña](US8)
+
+####MEET UP
 * [US9 Registro de Temas para Meetup](US9)
 * [US10 Visualización del Meetup](US10)
 * [US11 Solicitud de Registro de Usuario a Meetup](US11)
@@ -29,4 +29,3 @@
 * [US16 Listado de Posiciones](US16)
 * [US17 Borrado de Posiciones](US17)
 * [US18 Free](US18)
-
