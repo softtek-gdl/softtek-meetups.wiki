@@ -10,7 +10,7 @@
 * [US5 Complementar la Información Perfil de Usuario ](US5)
 
 ####CONTRASEÑAS
-* [US6 Solicitud de Cambio de Usuario y Contraseña](US6)
+* [US6 Solicitud de recuperación de Usuario y Contraseña](US6)
 
 ####MEET UP
 * [US7 Registro de Temas para “Meetup”  ](US7)
