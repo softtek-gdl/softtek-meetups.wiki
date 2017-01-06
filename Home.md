@@ -22,7 +22,7 @@
 * [US13 Captura de Asistencia](US13)
 
 ####ASISTENCIA
-* [US14 Captura de Asistencia ](US14)
+* [US14 Listado de Asistentes](US14)
 * [US15 Listado de Asistentes ](US15)
 
 ####POSICIONES
