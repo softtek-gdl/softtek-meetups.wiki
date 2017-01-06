@@ -23,7 +23,7 @@
 
 ####ASISTENCIA
 * [US14 Listado de Asistentes](US14)
-* [US15 Listado de Asistentes ](US15)
+* [US15 Posiciones Abiertas](US15)
 
 ####POSICIONES
 * [US16 Posiciones Abiertas  ](US16)
