@@ -29,3 +29,7 @@
 * [US16 Listado de Posiciones](US16)
 * [US17 Borrado de Posiciones](US17)
 * [US18 Free](US18)
+
+###CONFIGURACION
+
+* [Configuracion de Proxy](Configuración de proxies para el entorno de desarrollo local)
