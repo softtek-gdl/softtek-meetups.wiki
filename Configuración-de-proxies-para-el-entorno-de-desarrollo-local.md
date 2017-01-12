@@ -45,11 +45,14 @@ Notesé que tienen que agregarse configuraciones para http y https.
 _Bower_
 
 En este caso editar el archivo .bowerrc y agregar la configuración del proxy
+
+```groovy
 {
     "directory": "app/bower_components",
     "registry": "http://bower.herokuapp.com",
     "proxy": "http://web-proxy.houston.hpecorp.net:8080",
     "https-proxy": "https://web-proxy.houston.hpecorp.net:8080"
 }
+```
 
 
