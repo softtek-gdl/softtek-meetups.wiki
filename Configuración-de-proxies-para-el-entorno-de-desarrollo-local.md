@@ -25,6 +25,7 @@ Localizar la etiqueta proxies, descomentarla y agregar el proxie. Por ejemplo:
 _Gradle_
 Se debe editar el archivo gradle el archivo gradle.properties usualmente localizado en la carpeta .gradle dentro del home de su usuario, agregando el proxy.
 
+```bash
 ## Proxy setup
 systemProp.proxySet="true"
 systemProp.http.keepAlive="true"
@@ -35,6 +36,7 @@ systemProp.https.keepAlive="true"
 systemProp.https.proxyHost=web-proxy.houston.hpecorp.net
 systemProp.https.proxyPort=8080
 ## end of proxy setup
+```
 
 En este caso es posible ejecutar sin configurar el proxy usando los siguientes parametros
 -Dhttp.proxyHost=web-proxy.houston.hpecorp.net -Dhttp.proxyPort=8080
