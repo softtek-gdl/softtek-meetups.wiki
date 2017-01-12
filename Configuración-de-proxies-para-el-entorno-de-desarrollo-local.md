@@ -38,9 +38,10 @@ systemProp.https.proxyPort=8080
 ## end of proxy setup
 ```
 
-En este caso es posible ejecutar sin configurar el proxy usando los siguientes parametros
--Dhttp.proxyHost=web-proxy.houston.hpecorp.net -Dhttp.proxyPort=8080
--Dhttps.proxyHost=web-proxy.houston.hpecorp.net -Dhttps.proxyPort=8080
+En este caso es posible ejecutar sin configurar el proxy usando los siguientes parametros:
+
+`-Dhttp.proxyHost=web-proxy.houston.hpecorp.net -Dhttp.proxyPort=8080`
+`-Dhttps.proxyHost=web-proxy.houston.hpecorp.net -Dhttps.proxyPort=8080`
 
 Notesé que tienen que agregarse configuraciones para http y https.
 
