@@ -5,7 +5,7 @@ Este archivo está localizado en ${PROJECT_HOME}/src/main/resources/application.
 ```properties
 spring.messages.basename=i18n/messages
 
-spring.datasource.url=jdbc:mysql://localhost:3306/vetlog_spring_boot
+spring.datasource.url=jdbc:mysql://localhost:3306/softtek_meetups
 spring.datasource.username=username
 spring.datasource.password=password
 spring.datasource.driver-class-name=com.mysql.jdbc.Driver
