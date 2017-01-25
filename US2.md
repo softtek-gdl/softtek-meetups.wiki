@@ -9,6 +9,6 @@ El proceso de validación deberá requerir:
 * Correo electrónico (Único para cada usuario)
 * Nombre(s)
 * Apellidos
-* Nombre de Usuario
+* Nombre de Usuario (Único para cada usuario)
 * Contraseña
 * Confirmación de Contraseña
