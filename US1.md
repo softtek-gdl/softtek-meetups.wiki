@@ -1,7 +1,7 @@
 ### US1 Perfiles
 
 **Como** Usuario
-**Deseo que** pueda tener los perfiles de administrator, user y staff
+**Deseo que** pueda tener los perfiles de administrator y user
 **De tal manera** que pueda accesar a diferente nivel de información dentro de la plataforma
 
 Criterios de Aceptación
