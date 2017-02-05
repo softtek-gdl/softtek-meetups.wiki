@@ -32,7 +32,7 @@
 
 ####CONFIGURACION
 * [Configuracion de Proxy](Configuración de proxies para el entorno de desarrollo local)
-* [Configuracion de Properties](Configuracion de Propoperties)
+* [Configuracion de Properties](Configuracion-de-Properties)
 
 ####ARQUITECTURA
 * [Networking](Networking)
