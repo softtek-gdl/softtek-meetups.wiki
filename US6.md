@@ -1,4 +1,4 @@
-###Solicitud de recuperación de Usuario y Contraseña
+###Solicitud de recuperación de contraseña
 
 **Como** usuario de la plataforma **deseo** poder solicitar un cambio de contraseña **de tal manera** que pueda ingresar una nueva contraseña asociada en la plataforma a mi usuario
 
