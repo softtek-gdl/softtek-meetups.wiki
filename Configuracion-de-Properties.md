@@ -16,5 +16,5 @@ spring.jpa.hibernate.ddl-auto=create-drop
 emailer.url=http://jmailer.josdem.io/emailer/
 emailer.path=message
 emailer.template.register=register.ftl
-server.name:http://localhost:8080/
+server.name=http://localhost:8080/
 ```
