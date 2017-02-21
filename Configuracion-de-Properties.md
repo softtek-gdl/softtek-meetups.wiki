@@ -11,7 +11,8 @@ spring.datasource.password=password
 spring.datasource.driver-class-name=com.mysql.jdbc.Driver
 
 spring.jpa.generate-ddl=true
-spring.jpa.hibernate.ddl-auto=create-drop
+spring.jpa.hibernate.ddl-auto=update
+spring.profiles.include=development
 
 emailer.url=http://jmailer.josdem.io/emailer/
 emailer.path=message
