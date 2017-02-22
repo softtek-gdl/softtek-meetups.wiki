@@ -52,7 +52,7 @@ spring:
   profiles:
     include: development
 emailer:
-  url: http://localhost:8081/emailer/
+  url: http://jmailer.josdem.io/emailer/
   path: message
   template:
     register: register.ftl
