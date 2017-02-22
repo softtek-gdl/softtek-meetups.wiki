@@ -20,3 +20,42 @@ template.register.name=register.ftl
 template.register.path=recovery/activate/
 server.name=http://localhost:8080/
 ```
+
+Si estás usando una pataforma iOS o Linux, crea un directorio en el ${USER_HOME} llamado .softtek_meetups y dentro un archivo llamado `application-development.yaml` con este contenido
+
+```yaml
+spring:
+  messages:
+     basename: i18n/messages
+  datasource:
+    url:  jdbc:mysql://localhost:3306/softtek_meetups
+    username: username
+    password: password
+    driverClassName: com.mysql.jdbc.Driver
+    maxActive:  50
+    maxIdle: 5
+    minIdle: 25
+    initialSize: 10
+    validationQuery: SELECT 1
+    testOnBorrow: true
+    testOnReturn: false
+    testWhileIdle: true
+    timeBetweenEvictionRunsMillis: 5000
+    minEvictableIdleTimeMillis: 60000
+    maxWait: 10000
+    template:
+      cache: false
+  jpa:
+    generateDdl: true
+    hibernate:
+      DdlAuto: update
+  profiles:
+    include: development
+emailer:
+  url: http://localhost:8081/emailer/
+  path: message
+  template:
+    register: register.ftl
+server:
+  name: http://localhost:8080/
+```
