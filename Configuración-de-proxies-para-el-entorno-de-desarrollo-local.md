@@ -17,7 +17,7 @@ Localizar la etiqueta proxies, descomentarla y agregar el proxie. Por ejemplo:
 
   <proxies>
     <proxy>
-      <host>web-proxy.houston.hpecorp.net</host>
+      <host>proxy-txn.austin.hpicorp.net</host>
       <port>8080</port>
     </proxy>
   </proxies>
@@ -29,11 +29,11 @@ Se debe editar el archivo gradle el archivo gradle.properties usualmente localiz
 ## Proxy setup
 systemProp.proxySet="true"
 systemProp.http.keepAlive="true"
-systemProp.http.proxyHost=web-proxy.houston.hpecorp.net
+systemProp.http.proxyHost=proxy-txn.austin.hpicorp.net
 systemProp.http.proxyPort=8080
 
 systemProp.https.keepAlive="true"
-systemProp.https.proxyHost=web-proxy.houston.hpecorp.net
+systemProp.https.proxyHost=proxy-txn.austin.hpicorp.net
 systemProp.https.proxyPort=8080
 ## end of proxy setup
 ```
@@ -41,8 +41,8 @@ systemProp.https.proxyPort=8080
 En este caso es posible ejecutar sin configurar el proxy usando los siguientes parametros:
 
 ```bash
--Dhttp.proxyHost=web-proxy.houston.hpecorp.net -Dhttp.proxyPort=8080
--Dhttps.proxyHost=web-proxy.houston.hpecorp.net -Dhttps.proxyPort=8080
+-Dhttp.proxyHost=proxy-txn.austin.hpicorp.net -Dhttp.proxyPort=8080
+-Dhttps.proxyHost=proxy-txn.austin.hpicorp.net -Dhttps.proxyPort=8080
 ```
 
 Notesé que tienen que agregarse configuraciones para http y https.
@@ -55,8 +55,8 @@ En este caso editar el archivo .bowerrc y agregar la configuración del proxy
 {
     "directory": "app/bower_components",
     "registry": "http://bower.herokuapp.com",
-    "proxy": "http://web-proxy.houston.hpecorp.net:8080",
-    "https-proxy": "https://web-proxy.houston.hpecorp.net:8080"
+    "proxy": "http://proxy-txn.austin.hpicorp.net:8080",
+    "https-proxy": "https://proxy-txn.austin.hpicorp.net:8080"
 }
 ```
 
