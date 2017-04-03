@@ -31,7 +31,7 @@
 * [US18 Free](US18)
 
 #### CONFIGURACION
-* [Configuracion de Proxy](Configuración de proxies para el entorno de desarrollo local)
+* [Configuracion de Proxy](Configuración-de-proxies-para-el-entorno-de-desarrollo-local)
 * [Configuracion de Properties](Configuracion-de-Properties)
 
 #### ARQUITECTURA
