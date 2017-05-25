@@ -54,8 +54,9 @@ spring:
 emailer:
   url: http://jmailer.josdem.io/emailer/
   path: message
-  template:
-    register: register.ftl
+template:
+  register: 
+    name: register.ftl
 server:
   name: http://localhost:8080/
 ```
