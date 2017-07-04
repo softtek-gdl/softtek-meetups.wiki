@@ -19,6 +19,7 @@ emailer.path=message
 template.register.name=register.ftl
 template.register.path=recovery/activate/
 server.name=http://localhost:8080/
+token=token
 ```
 
 Si estás usando una pataforma iOS o Linux, crea un directorio en el ${USER_HOME} llamado .softtek_meetups y dentro un archivo llamado `application-development.yaml` con este contenido
@@ -59,4 +60,5 @@ template:
     name: register.ftl
 server:
   name: http://localhost:8080/
+token: token
 ```
