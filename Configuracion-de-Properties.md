@@ -30,8 +30,8 @@ spring:
      basename: i18n/messages
   datasource:
     url:  jdbc:mysql://localhost:3306/softtek_meetups
-    username: username
-    password: password
+    username: softtekMeetupsUser
+    password: s0ftt3kDB
     driverClassName: com.mysql.jdbc.Driver
     maxActive:  50
     maxIdle: 5
@@ -56,9 +56,12 @@ emailer:
   url: http://jmailer.josdem.io/emailer/
   path: message
 template:
-  register: 
+  register:
+    path: recovery/activate/
     name: register.ftl
-server:
-  name: http://localhost:8080/
+  forgot:
+    name: forgotPassword.ftl
+    path: recovery/forgot/
+server: http://localhost:8080/
 token: token
 ```
