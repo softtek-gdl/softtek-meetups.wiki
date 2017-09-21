@@ -1,4 +1,4 @@
-###Recuperación de Contraseña
+### Recuperación de Contraseña
 
 **Como** Usuario
 **Deseo** poder recuperar mi contraseña 
