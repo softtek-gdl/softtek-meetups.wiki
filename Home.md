@@ -34,6 +34,9 @@
 * [Configuracion de Proxy](Configuración-de-proxies-para-el-entorno-de-desarrollo-local)
 * [Configuracion de Properties](Configuracion-de-Properties)
 
+#### RUN
+* [Run with Gradle](execution)
+
 #### ARQUITECTURA
 * [Networking](Networking)
 * [Arquitectura REST](Arquitectura-REST)
