@@ -30,8 +30,8 @@ spring:
      basename: i18n/messages
   datasource:
     url:  jdbc:mysql://localhost:3306/softtek_meetups
-    username: softtekMeetupsUser
-    password: s0ftt3kDB
+    username: username
+    password: password
     driverClassName: com.mysql.jdbc.Driver
     maxActive:  50
     maxIdle: 5
