@@ -5,13 +5,11 @@ Este archivo está localizado en ${PROJECT_HOME}/src/main/resources/application.
 ```properties
 spring.messages.basename=i18n/messages
 
-spring.datasource.url=jdbc:mysql://localhost:3306/softtek_meetups
-spring.datasource.username=username
-spring.datasource.password=password
-spring.datasource.driver-class-name=com.mysql.jdbc.Driver
+spring.data.mongodb.database=softtek_meetups
+spring.data.mongodb.host=localhost
+spring.data.mongodb.username=username
+spring.data.mongodb.password=password
 
-spring.jpa.generate-ddl=true
-spring.jpa.hibernate.ddl-auto=update
 spring.profiles.include=development
 
 emailer.url=http://jmailer.josdem.io/emailer/
@@ -28,28 +26,12 @@ Si estás usando una pataforma iOS o Linux, crea un directorio en el ${USER_HOME
 spring:
   messages:
      basename: i18n/messages
-  datasource:
-    url:  jdbc:mysql://localhost:3306/softtek_meetups
-    username: username
-    password: password
-    driverClassName: com.mysql.jdbc.Driver
-    maxActive:  50
-    maxIdle: 5
-    minIdle: 25
-    initialSize: 10
-    validationQuery: SELECT 1
-    testOnBorrow: true
-    testOnReturn: false
-    testWhileIdle: true
-    timeBetweenEvictionRunsMillis: 5000
-    minEvictableIdleTimeMillis: 60000
-    maxWait: 10000
-    template:
-      cache: false
-  jpa:
-    generateDdl: true
-    hibernate:
-      DdlAuto: update
+  data:
+    mongodb:
+      database: softtek_meetups
+      host: localhost
+      username: username
+      password: password
   profiles:
     include: development
 emailer:
